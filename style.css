@@ -1,0 +1,104 @@
+
+
+        /* NavBar */
+        .navbar {
+            background-color:#0C2B4E ;
+        }
+        .navbar-logo {
+            color:#EFBF04;
+            font-size: 1.5rem ;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .nav-link {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        /*  Hero Section */
+        .hero-section {
+            background: url(assets/heading.png) no-repeat center center/cover;
+            height: 80vh;
+            color: white;
+            position: relative;
+        }
+        .hero-section::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4); 
+        }
+        .hero-content {
+            z-index: 10;
+        }
+        .hero-content h1 {
+           color: #EFBF04;
+
+            font-size: 3.5rem; /* Large on desktop */
+        }
+        .hero-content .btn {
+            background-color: #EFBF04;
+            border: none;
+            color: white;
+            font-size: 1.25rem;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+        }
+        /* Mobile adjustments */
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 3rem; /* Smaller  on mobile */
+            }
+        }
+
+        /* Menu Section */
+       
+        .menu-item img {
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px 8px 0 0; /* Only top corners rounded */
+        }
+        .menu-item .card {
+            border: none;
+            border-radius: 8px;
+        }
+        .menu-item .card-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .menu-item .card-text {
+            font-size: 1rem;
+        }
+      
+        /* About Us Section */
+        .about-image {
+            height: 400px;
+            border-radius: 8px;
+        }
+        
+        /*  Contact Section */
+   
+        #contact .form-label {
+            font-weight: 600;
+        }
+     
+        #contact .btn-dark {
+            background-color: #EFBF04;
+            color: black;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.2rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0C2B4E;
+        }
+       
+        footer .fab:hover {
+           color: gray ;
+        }
+   
